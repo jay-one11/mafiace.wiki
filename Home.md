@@ -1,6 +1,6 @@
 # Mafiace
 
-![MafiaceBanner](uploads/6ee578d845cc3c9f033bd24440064c83/MafiaceBanner.png)
+![MafiaceBanner](https://user-images.githubusercontent.com/73393475/156933643-73eb6f68-3011-4783-84ef-607018f2fbd8.png)
 
 <br>
 

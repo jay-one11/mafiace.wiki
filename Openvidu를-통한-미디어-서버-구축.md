@@ -6,8 +6,7 @@ Kurento 미디어 서버를 한번 더 래핑하여 구현하였기 때문에 �
 
 <br>
 
-![image](uploads/36d2dbf3497d8d11e9c68188b9d30974/image.png)
-
+![image](https://user-images.githubusercontent.com/73393475/156933873-2ff3a67f-b5a8-4802-aa9a-dfe0fcc6e273.png)
 <br>
 
 Back-End에서는 세션/토큰 등 화상채팅을 관리한다. 공식 홈페이지에 있는 코드들 그냥 가져다 쓰면 된다.
@@ -36,12 +35,10 @@ curl https://s3-eu-west-1.amazonaws.com/aws.openvidu.io/install_openvidu_latest.
    vi .env
 ```
 
-![image](uploads/f44f8af856eb7005e88dff9314808c5f/image.png)
-
+![image](https://user-images.githubusercontent.com/73393475/156933878-5885a7f7-bf4d-4ccf-84eb-79402fb9fddc.png)
 4. 로컬에서 도메인 접속 확인과 미디어 서버 세션 테스트
-   ![image](uploads/b4d0cf3d884f6633cbd7eef33159b229/image.png)
-   ![image](uploads/b6988b2f94ddc9e72b57ef1637ca8917/image.png)
-
+![image](https://user-images.githubusercontent.com/73393475/156933884-29c865ac-c83b-4c74-bcd8-193e75239eee.png)  
+![image](https://user-images.githubusercontent.com/73393475/156933890-5566177e-14cf-4bd0-a5a4-e38c03eec984.png)
 <br>
 
 <br>
